@@ -29,6 +29,7 @@ python3 -B bench.py score --tier standard --window 3 --receipts /tmp/oracle.json
 
 ~~~sh
 python3 -B annotate.py packet --out /tmp/blind.jsonl
+python3 -B annotate.py packet --format html --out /tmp/blind.html --template-out /tmp/template.jsonl
 python3 -B annotate.py packet --ids w11-u07 w12-u19 --out /tmp/two.jsonl
 python3 -B annotate.py merge --a /tmp/panel-a.jsonl --b /tmp/panel-b.jsonl --out /tmp/merged
 ~~~

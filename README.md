@@ -6,7 +6,7 @@
 
 v2 适合检查同一段长对话里的漏引、错引和旧版本。每段原始对话按一个会话入库时，26 个需要历史的标准出处全在当前会话。下文保留 v2 的档位和复现步骤。
 
-当前版本 **memy-public-long-v2** 收录 13 段 WildChat 公开会话中的 40 个真实追问，每题前有 1–43 轮完整问答，涵盖办公写作、编程、数据分析、学习和日常任务。每题附两份独立标注和可回查的原文出处。[数据集与评分说明](datasets/memy-public-long-v2/README.md) · [逐题浏览文件](datasets/memy-public-long-v2/examples.html) · [评测能力与局限](audit/README.md)
+冻结版 **memy-public-long-v2** 收录 13 段 WildChat 公开会话中的 40 个真实追问，每题前有 1–43 轮完整问答，涵盖办公写作、编程、数据分析、学习和日常任务。每题附两份独立标注和可回查的原文出处。[数据集与评分说明](datasets/memy-public-long-v2/README.md) · [逐题浏览文件](datasets/memy-public-long-v2/examples.html) · [评测能力与局限](audit/README.md)
 
 | 档位 | 追问 | 会话 |
 | --- | ---: | ---: |

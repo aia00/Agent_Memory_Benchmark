@@ -12,15 +12,24 @@ def oracle(s, p, budget):
     for item in s.gaps(p):
         alternatives = []
         for bundle in item["sources_any_of"]:
-            needed = [(p["group"]+":"+q["id"], q["quote"]) for q in bundle if not carries(q, shown, p["group"])]
-            if needed and all(carries(q, prior+shown, p["group"]) for q in bundle):
+            needed = [
+                (p["group"] + ":" + q["id"], q["quote"])
+                for q in bundle
+                if not carries(q, shown, p["group"])
+            ]
+            if needed and all(carries(q, prior + shown, p["group"]) for q in bundle):
                 alternatives.append(needed)
         require(alternatives, f"{p['id']}:{item['item']}: no deliverable reference for window")
         choices.append(alternatives)
+
     def packed(combo):
         pairs = list(dict.fromkeys(pair for group in combo for pair in group))
-        return [(src, text) for src, text in pairs
-                if not any(s == src and text != t and text in t for s, t in pairs)]
+        return [
+            (src, text)
+            for src, text in pairs
+            if not any(s == src and text != t and text in t for s, t in pairs)
+        ]
+
     best = min((packed(c) for c in product(*choices)), key=lambda x: sum(len(t) for _, t in x))
     require(sum(len(t) for _, t in best) <= budget, f"{p['id']}: oracle exceeds budget")
     return [{"source": src, "text": text} for src, text in best]
@@ -37,14 +46,16 @@ def baseline(s, cases, window, name, budget):
             snippets = v2.lexical_evidence({"query": p["query"], "history": prior}, budget)
         elif name == "last-pair":
             pair = prior[-2:]
-            sizes = [min(len(m["text"]), budget//2) for m in pair]
+            sizes = [min(len(m["text"]), budget // 2) for m in pair]
             for j, msg in enumerate(pair):
-                sizes[j] += min(len(msg["text"])-sizes[j], budget-sum(sizes))
-            snippets = [{"source": m["source"], "text": m["text"][:n]} for m,n in zip(pair,sizes) if n]
+                sizes[j] += min(len(msg["text"]) - sizes[j], budget - sum(sizes))
+            snippets = [
+                {"source": m["source"], "text": m["text"][:n]} for m, n in zip(pair, sizes) if n
+            ]
         elif name == "recent-user-5":
             left = budget
             for msg in [m for m in prior if m["role"] == "user"][-5:]:
-                excerpt = msg["text"][:min(400,left)]
+                excerpt = msg["text"][: min(400, left)]
                 if excerpt:
                     snippets.append({"source": msg["source"], "text": excerpt})
                     left -= len(excerpt)
