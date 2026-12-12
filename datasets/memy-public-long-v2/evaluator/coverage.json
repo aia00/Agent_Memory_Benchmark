@@ -1,0 +1,50 @@
+{
+  "chats": 13,
+  "questions": 40,
+  "languages": {
+    "Chinese": 7,
+    "English": 6
+  },
+  "domains_by_question": {
+    "编程": 12,
+    "数据分析": 3,
+    "办公写作": 7,
+    "学习": 5,
+    "创意": 5,
+    "日常与办公": 6,
+    "办公运营": 2
+  },
+  "classes": {
+    "history": 26,
+    "current": 12,
+    "unknown": 2
+  },
+  "nearest_reference_age": {
+    "1": 14,
+    "2–5": 5,
+    "6–15": 5,
+    "16+": 2
+  },
+  "verified_same_task_later_day": [
+    "w01-u34",
+    "w02-u26",
+    "w03-u22",
+    "w04-u34",
+    "w08-u18"
+  ],
+  "verified_repeated_edits": [
+    "w02-u26",
+    "w03-u22",
+    "w04-u34",
+    "w05-u20",
+    "w06-u18",
+    "w09-u16",
+    "w11-u44",
+    "w12-u27"
+  ],
+  "both_at_same_checkpoint": [
+    "w02-u26",
+    "w03-u22",
+    "w04-u34"
+  ]
+}

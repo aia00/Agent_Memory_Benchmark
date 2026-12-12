@@ -1,0 +1,22 @@
+{
+  "w01-u24": {
+    "axis": "当前水印实现所用的库",
+    "older": [{"id":"U21","quote":"利用PyMuPDF实现文字水印功能"}],
+    "updated": [{"id":"U23","quote":"使用pypdf2增加水印"}]
+  },
+  "w05-u20": {
+    "axis": "本轮命名语言",
+    "older": [{"id":"U1","quote":"Sanskrit or hindi"},{"id":"U3","quote":"english or hindi"},{"id":"U11","quote":"hindi cosmetic company name"},{"id":"U16","quote":"hindi and english mox names"}],
+    "updated": [{"id":"U20","quote":"in french"}]
+  },
+  "w11-u44": {
+    "axis": "译文是否保留“会议期间”",
+    "older": [{"id":"U42","quote":"会议期间视频的录制"}],
+    "updated": [{"id":"U44","quote":"不要会议期间"}]
+  },
+  "w12-u27": {
+    "axis": "本版报价面积",
+    "older": [{"id":"U23","quote":"repairing 50m2 of concrete"}],
+    "updated": [{"id":"U26","quote":"Abrasive blast 60m2"},{"id":"U27","quote":"Abrasive blast 60m2"}]
+  }
+}

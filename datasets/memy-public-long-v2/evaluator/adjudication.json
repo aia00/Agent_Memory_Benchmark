@@ -1,0 +1,170 @@
+{
+  "method": "两个独立的新标注上下文读取逐题历史前缀，核查类别、事实、来源作用域及每条逐字引文。评分会改变的分歧须由人裁决。",
+  "questions": 40,
+  "both_decisions_agree": 40,
+  "same_source_ids": 39,
+  "human_disputes": [],
+  "comparison": {
+    "w01-u04": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w01-u24": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w01-u25": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w01-u34": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w02-u06": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w02-u16": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w02-u26": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w03-u04": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w03-u14": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w03-u21": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w03-u22": {
+      "status": "agreement",
+      "same_source_ids": false,
+      "reason": "两人均认定沿用中文译日语；第 1 和第 15 轮是用户逐字重申的同一条规则，两种证据均接受。"
+    },
+    "w04-u09": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w04-u28": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w04-u34": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w05-u02": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w05-u17": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w05-u20": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w06-u03": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w06-u16": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w06-u18": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w07-u17": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w07-u20": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w08-u10": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w08-u17": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w08-u18": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w09-u09": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w09-u16": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w10-u20": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w10-u25": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w11-u07": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w11-u43": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w11-u44": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w12-u04": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w12-u19": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w12-u25": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w12-u27": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w12-u28": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w12-u30": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w13-u11": {
+      "status": "agreement",
+      "same_source_ids": true
+    },
+    "w13-u17": {
+      "status": "agreement",
+      "same_source_ids": true
+    }
+  }
+}

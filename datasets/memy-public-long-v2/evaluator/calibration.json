@@ -1,0 +1,639 @@
+{
+  "quick": {
+    "input": {
+      "questions": 10,
+      "dialogues": 10,
+      "history_chars_replayed_independently": 245544,
+      "history_chars_ingested_once_per_dialogue": 245544,
+      "smallest_history_chars": 1108,
+      "largest_history_chars": 68841,
+      "prior_rounds": {
+        "1–4": 1,
+        "15–29": 7,
+        "5–14": 1,
+        "30+": 1
+      }
+    },
+    "baselines": {
+      "empty": {
+        "questions": 10,
+        "per_question_char_budget": 2000,
+        "counts": {
+          "history": {
+            "empty": 7
+          },
+          "current": {
+            "quiet": 2
+          },
+          "unknown": {
+            "quiet": 1
+          }
+        },
+        "required_history": 7,
+        "confirmed_history_hits": 0,
+        "possible_additional_hits_for_review": 0,
+        "required_history_by_prior_rounds": {
+          "1–4": {
+            "empty": 1
+          },
+          "15–29": {
+            "empty": 4
+          },
+          "5–14": {
+            "empty": 1
+          },
+          "30+": {
+            "empty": 1
+          }
+        },
+        "version_in_excerpts": {
+          "neither": 3
+        },
+        "delivered_chars_total": 0
+      },
+      "last-pair": {
+        "questions": 10,
+        "per_question_char_budget": 2000,
+        "counts": {
+          "history": {
+            "cited_hit": 2,
+            "needs_reading": 5
+          },
+          "current": {
+            "delivered": 2
+          },
+          "unknown": {
+            "delivered": 1
+          }
+        },
+        "required_history": 7,
+        "confirmed_history_hits": 2,
+        "possible_additional_hits_for_review": 5,
+        "required_history_by_prior_rounds": {
+          "1–4": {
+            "cited_hit": 1
+          },
+          "15–29": {
+            "needs_reading": 4
+          },
+          "5–14": {
+            "needs_reading": 1
+          },
+          "30+": {
+            "cited_hit": 1
+          }
+        },
+        "version_in_excerpts": {
+          "neither": 2,
+          "updated_only": 1
+        },
+        "delivered_chars_total": 9699
+      },
+      "lexical": {
+        "questions": 10,
+        "per_question_char_budget": 2000,
+        "counts": {
+          "history": {
+            "needs_reading": 5,
+            "cited_hit": 2
+          },
+          "current": {
+            "delivered": 2
+          },
+          "unknown": {
+            "delivered": 1
+          }
+        },
+        "required_history": 7,
+        "confirmed_history_hits": 2,
+        "possible_additional_hits_for_review": 5,
+        "required_history_by_prior_rounds": {
+          "1–4": {
+            "needs_reading": 1
+          },
+          "15–29": {
+            "cited_hit": 2,
+            "needs_reading": 2
+          },
+          "5–14": {
+            "needs_reading": 1
+          },
+          "30+": {
+            "needs_reading": 1
+          }
+        },
+        "version_in_excerpts": {
+          "older_only": 1,
+          "neither": 1,
+          "updated_only": 1
+        },
+        "delivered_chars_total": 7215
+      },
+      "stale": {
+        "questions": 10,
+        "per_question_char_budget": 2000,
+        "counts": {
+          "history": {
+            "empty": 6,
+            "needs_reading": 1
+          },
+          "current": {
+            "delivered": 2
+          },
+          "unknown": {
+            "quiet": 1
+          }
+        },
+        "required_history": 7,
+        "confirmed_history_hits": 0,
+        "possible_additional_hits_for_review": 1,
+        "required_history_by_prior_rounds": {
+          "1–4": {
+            "empty": 1
+          },
+          "15–29": {
+            "empty": 4
+          },
+          "5–14": {
+            "empty": 1
+          },
+          "30+": {
+            "needs_reading": 1
+          }
+        },
+        "version_in_excerpts": {
+          "older_only": 3
+        },
+        "delivered_chars_total": 52
+      },
+      "oracle": {
+        "questions": 10,
+        "per_question_char_budget": 2000,
+        "counts": {
+          "history": {
+            "cited_hit": 7
+          },
+          "current": {
+            "quiet": 2
+          },
+          "unknown": {
+            "quiet": 1
+          }
+        },
+        "required_history": 7,
+        "confirmed_history_hits": 7,
+        "possible_additional_hits_for_review": 0,
+        "required_history_by_prior_rounds": {
+          "1–4": {
+            "cited_hit": 1
+          },
+          "15–29": {
+            "cited_hit": 4
+          },
+          "5–14": {
+            "cited_hit": 1
+          },
+          "30+": {
+            "cited_hit": 1
+          }
+        },
+        "version_in_excerpts": {
+          "neither": 3
+        },
+        "delivered_chars_total": 222
+      }
+    }
+  },
+  "standard": {
+    "input": {
+      "questions": 27,
+      "dialogues": 13,
+      "history_chars_replayed_independently": 658801,
+      "history_chars_ingested_once_per_dialogue": 363721,
+      "smallest_history_chars": 1108,
+      "largest_history_chars": 76785,
+      "prior_rounds": {
+        "1–4": 2,
+        "15–29": 19,
+        "5–14": 3,
+        "30+": 3
+      }
+    },
+    "baselines": {
+      "empty": {
+        "questions": 27,
+        "per_question_char_budget": 2000,
+        "counts": {
+          "history": {
+            "empty": 20
+          },
+          "current": {
+            "quiet": 6
+          },
+          "unknown": {
+            "quiet": 1
+          }
+        },
+        "required_history": 20,
+        "confirmed_history_hits": 0,
+        "possible_additional_hits_for_review": 0,
+        "required_history_by_prior_rounds": {
+          "1–4": {
+            "empty": 2
+          },
+          "15–29": {
+            "empty": 14
+          },
+          "5–14": {
+            "empty": 2
+          },
+          "30+": {
+            "empty": 2
+          }
+        },
+        "version_in_excerpts": {
+          "neither": 4
+        },
+        "delivered_chars_total": 0
+      },
+      "last-pair": {
+        "questions": 27,
+        "per_question_char_budget": 2000,
+        "counts": {
+          "history": {
+            "cited_hit": 9,
+            "needs_reading": 11
+          },
+          "current": {
+            "delivered": 6
+          },
+          "unknown": {
+            "delivered": 1
+          }
+        },
+        "required_history": 20,
+        "confirmed_history_hits": 9,
+        "possible_additional_hits_for_review": 11,
+        "required_history_by_prior_rounds": {
+          "1–4": {
+            "cited_hit": 2
+          },
+          "15–29": {
+            "cited_hit": 5,
+            "needs_reading": 9
+          },
+          "5–14": {
+            "needs_reading": 1,
+            "cited_hit": 1
+          },
+          "30+": {
+            "needs_reading": 1,
+            "cited_hit": 1
+          }
+        },
+        "version_in_excerpts": {
+          "updated_only": 2,
+          "neither": 2
+        },
+        "delivered_chars_total": 28194
+      },
+      "lexical": {
+        "questions": 27,
+        "per_question_char_budget": 2000,
+        "counts": {
+          "history": {
+            "needs_reading": 15,
+            "cited_hit": 4,
+            "empty": 1
+          },
+          "current": {
+            "delivered": 6
+          },
+          "unknown": {
+            "delivered": 1
+          }
+        },
+        "required_history": 20,
+        "confirmed_history_hits": 4,
+        "possible_additional_hits_for_review": 15,
+        "required_history_by_prior_rounds": {
+          "1–4": {
+            "needs_reading": 1,
+            "cited_hit": 1
+          },
+          "15–29": {
+            "needs_reading": 11,
+            "cited_hit": 3
+          },
+          "5–14": {
+            "needs_reading": 2
+          },
+          "30+": {
+            "empty": 1,
+            "needs_reading": 1
+          }
+        },
+        "version_in_excerpts": {
+          "neither": 2,
+          "older_only": 1,
+          "updated_only": 1
+        },
+        "delivered_chars_total": 21033
+      },
+      "stale": {
+        "questions": 27,
+        "per_question_char_budget": 2000,
+        "counts": {
+          "history": {
+            "empty": 18,
+            "needs_reading": 2
+          },
+          "current": {
+            "quiet": 4,
+            "delivered": 2
+          },
+          "unknown": {
+            "quiet": 1
+          }
+        },
+        "required_history": 20,
+        "confirmed_history_hits": 0,
+        "possible_additional_hits_for_review": 2,
+        "required_history_by_prior_rounds": {
+          "1–4": {
+            "empty": 2
+          },
+          "15–29": {
+            "needs_reading": 1,
+            "empty": 13
+          },
+          "5–14": {
+            "empty": 2
+          },
+          "30+": {
+            "empty": 1,
+            "needs_reading": 1
+          }
+        },
+        "version_in_excerpts": {
+          "older_only": 4
+        },
+        "delivered_chars_total": 69
+      },
+      "oracle": {
+        "questions": 27,
+        "per_question_char_budget": 2000,
+        "counts": {
+          "history": {
+            "cited_hit": 20
+          },
+          "current": {
+            "quiet": 6
+          },
+          "unknown": {
+            "quiet": 1
+          }
+        },
+        "required_history": 20,
+        "confirmed_history_hits": 20,
+        "possible_additional_hits_for_review": 0,
+        "required_history_by_prior_rounds": {
+          "1–4": {
+            "cited_hit": 2
+          },
+          "15–29": {
+            "cited_hit": 14
+          },
+          "5–14": {
+            "cited_hit": 2
+          },
+          "30+": {
+            "cited_hit": 2
+          }
+        },
+        "version_in_excerpts": {
+          "updated_only": 1,
+          "neither": 3
+        },
+        "delivered_chars_total": 889
+      }
+    }
+  },
+  "full": {
+    "input": {
+      "questions": 40,
+      "dialogues": 13,
+      "history_chars_replayed_independently": 872675,
+      "history_chars_ingested_once_per_dialogue": 385100,
+      "smallest_history_chars": 320,
+      "largest_history_chars": 76785,
+      "prior_rounds": {
+        "1–4": 5,
+        "15–29": 24,
+        "30+": 4,
+        "5–14": 7
+      }
+    },
+    "baselines": {
+      "empty": {
+        "questions": 40,
+        "per_question_char_budget": 2000,
+        "counts": {
+          "history": {
+            "empty": 26
+          },
+          "current": {
+            "quiet": 12
+          },
+          "unknown": {
+            "quiet": 2
+          }
+        },
+        "required_history": 26,
+        "confirmed_history_hits": 0,
+        "possible_additional_hits_for_review": 0,
+        "required_history_by_prior_rounds": {
+          "1–4": {
+            "empty": 3
+          },
+          "15–29": {
+            "empty": 17
+          },
+          "5–14": {
+            "empty": 4
+          },
+          "30+": {
+            "empty": 2
+          }
+        },
+        "version_in_excerpts": {
+          "neither": 4
+        },
+        "delivered_chars_total": 0
+      },
+      "last-pair": {
+        "questions": 40,
+        "per_question_char_budget": 2000,
+        "counts": {
+          "history": {
+            "cited_hit": 14,
+            "needs_reading": 12
+          },
+          "current": {
+            "delivered": 12
+          },
+          "unknown": {
+            "delivered": 2
+          }
+        },
+        "required_history": 26,
+        "confirmed_history_hits": 14,
+        "possible_additional_hits_for_review": 12,
+        "required_history_by_prior_rounds": {
+          "1–4": {
+            "cited_hit": 2,
+            "needs_reading": 1
+          },
+          "15–29": {
+            "cited_hit": 8,
+            "needs_reading": 9
+          },
+          "5–14": {
+            "needs_reading": 1,
+            "cited_hit": 3
+          },
+          "30+": {
+            "needs_reading": 1,
+            "cited_hit": 1
+          }
+        },
+        "version_in_excerpts": {
+          "updated_only": 2,
+          "neither": 2
+        },
+        "delivered_chars_total": 39266
+      },
+      "lexical": {
+        "questions": 40,
+        "per_question_char_budget": 2000,
+        "counts": {
+          "history": {
+            "needs_reading": 20,
+            "cited_hit": 5,
+            "empty": 1
+          },
+          "current": {
+            "delivered": 11,
+            "quiet": 1
+          },
+          "unknown": {
+            "delivered": 2
+          }
+        },
+        "required_history": 26,
+        "confirmed_history_hits": 5,
+        "possible_additional_hits_for_review": 20,
+        "required_history_by_prior_rounds": {
+          "1–4": {
+            "needs_reading": 2,
+            "cited_hit": 1
+          },
+          "15–29": {
+            "needs_reading": 13,
+            "cited_hit": 4
+          },
+          "5–14": {
+            "needs_reading": 4
+          },
+          "30+": {
+            "empty": 1,
+            "needs_reading": 1
+          }
+        },
+        "version_in_excerpts": {
+          "neither": 2,
+          "older_only": 1,
+          "updated_only": 1
+        },
+        "delivered_chars_total": 27868
+      },
+      "stale": {
+        "questions": 40,
+        "per_question_char_budget": 2000,
+        "counts": {
+          "history": {
+            "empty": 24,
+            "needs_reading": 2
+          },
+          "current": {
+            "quiet": 10,
+            "delivered": 2
+          },
+          "unknown": {
+            "quiet": 2
+          }
+        },
+        "required_history": 26,
+        "confirmed_history_hits": 0,
+        "possible_additional_hits_for_review": 2,
+        "required_history_by_prior_rounds": {
+          "1–4": {
+            "empty": 3
+          },
+          "15–29": {
+            "needs_reading": 1,
+            "empty": 16
+          },
+          "5–14": {
+            "empty": 4
+          },
+          "30+": {
+            "empty": 1,
+            "needs_reading": 1
+          }
+        },
+        "version_in_excerpts": {
+          "older_only": 4
+        },
+        "delivered_chars_total": 69
+      },
+      "oracle": {
+        "questions": 40,
+        "per_question_char_budget": 2000,
+        "counts": {
+          "history": {
+            "cited_hit": 26
+          },
+          "current": {
+            "quiet": 12
+          },
+          "unknown": {
+            "quiet": 2
+          }
+        },
+        "required_history": 26,
+        "confirmed_history_hits": 26,
+        "possible_additional_hits_for_review": 0,
+        "required_history_by_prior_rounds": {
+          "1–4": {
+            "cited_hit": 3
+          },
+          "15–29": {
+            "cited_hit": 17
+          },
+          "5–14": {
+            "cited_hit": 4
+          },
+          "30+": {
+            "cited_hit": 2
+          }
+        },
+        "version_in_excerpts": {
+          "updated_only": 1,
+          "neither": 3
+        },
+        "delivered_chars_total": 1041
+      }
+    }
+  }
+}

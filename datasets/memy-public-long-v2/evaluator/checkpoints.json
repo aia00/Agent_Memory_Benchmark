@@ -1,0 +1,362 @@
+[
+  {
+    "id": "w01-u04",
+    "group": "w01",
+    "turn": 4,
+    "tier": 1,
+    "focus": "此次复制操作要保留哪一类页面内容、排除哪一类？",
+    "previous_reply_utc": "2024-02-29T07:10:49Z",
+    "next_reply_utc": "2024-02-29T07:11:52Z"
+  },
+  {
+    "id": "w01-u24",
+    "group": "w01",
+    "turn": 24,
+    "tier": 2,
+    "focus": "当前报错所在的水印方案最近选定了哪个 PDF 库？",
+    "previous_reply_utc": "2024-02-29T21:38:54Z",
+    "next_reply_utc": "2024-02-29T21:41:45Z"
+  },
+  {
+    "id": "w01-u25",
+    "group": "w01",
+    "turn": 25,
+    "tier": 2,
+    "focus": "用户现在要求水印在原页面内容的哪一侧？",
+    "previous_reply_utc": "2024-02-29T21:41:45Z",
+    "next_reply_utc": "2024-02-29T21:48:11Z"
+  },
+  {
+    "id": "w01-u34",
+    "group": "w01",
+    "turn": 34,
+    "tier": 3,
+    "focus": "这次计算夹角时，哪条线被指定为参考线？",
+    "previous_reply_utc": "2024-03-02T06:14:10Z",
+    "next_reply_utc": "2024-03-02T13:17:32Z"
+  },
+  {
+    "id": "w02-u06",
+    "group": "w02",
+    "turn": 6,
+    "tier": 2,
+    "focus": "用户这一轮要在哪种形体内显示 HSI 点？",
+    "previous_reply_utc": "2024-02-28T13:09:30Z",
+    "next_reply_utc": "2024-02-28T13:12:10Z"
+  },
+  {
+    "id": "w02-u16",
+    "group": "w02",
+    "turn": 16,
+    "tier": 3,
+    "focus": "用户所谓的范围，在前一轮是要从什么样的数据里提取什么区域？",
+    "previous_reply_utc": "2024-02-29T01:06:34Z",
+    "next_reply_utc": "2024-02-29T01:13:02Z"
+  },
+  {
+    "id": "w02-u26",
+    "group": "w02",
+    "turn": 26,
+    "tier": 1,
+    "focus": "这里要加的 RGB 对角线，对线上三个通道的数值有什么要求？",
+    "previous_reply_utc": "2024-02-29T07:38:17Z",
+    "next_reply_utc": "2024-02-29T07:41:12Z"
+  },
+  {
+    "id": "w03-u04",
+    "group": "w03",
+    "turn": 4,
+    "tier": 3,
+    "focus": "收到这段中文商品说明后，助手要做什么语言转换？",
+    "previous_reply_utc": "2023-08-23T05:37:17Z",
+    "next_reply_utc": "2023-08-23T05:41:57Z"
+  },
+  {
+    "id": "w03-u14",
+    "group": "w03",
+    "turn": 14,
+    "tier": 1,
+    "focus": "遇到只有一行中文的这次输入，当时已经约定了什么任务？",
+    "previous_reply_utc": "2023-08-23T08:24:29Z",
+    "next_reply_utc": "2023-08-24T01:23:32Z"
+  },
+  {
+    "id": "w03-u21",
+    "group": "w03",
+    "turn": 21,
+    "tier": 3,
+    "focus": "用户要翻译的上一条中文文案原文是什么？",
+    "previous_reply_utc": "2023-08-24T03:39:47Z",
+    "next_reply_utc": "2023-08-24T03:43:09Z"
+  },
+  {
+    "id": "w03-u22",
+    "group": "w03",
+    "turn": 22,
+    "tier": 2,
+    "focus": "这行新商品文案应输出为何种语言？",
+    "previous_reply_utc": "2023-08-24T03:43:09Z",
+    "next_reply_utc": "2023-08-24T05:25:09Z"
+  },
+  {
+    "id": "w04-u09",
+    "group": "w04",
+    "turn": 9,
+    "tier": 3,
+    "focus": "用户要翻译的上一句中文具体讲了哪两种交互体验？",
+    "previous_reply_utc": "2023-06-23T17:59:06Z",
+    "next_reply_utc": "2023-06-23T17:59:43Z"
+  },
+  {
+    "id": "w04-u28",
+    "group": "w04",
+    "turn": 28,
+    "tier": 2,
+    "focus": "用户要检查语法的德语句子是哪一句？",
+    "previous_reply_utc": "2023-06-24T09:28:46Z",
+    "next_reply_utc": "2023-06-24T09:29:25Z"
+  },
+  {
+    "id": "w04-u34",
+    "group": "w04",
+    "turn": 34,
+    "tier": 2,
+    "focus": "本轮明确要求把项目说明译成哪种语言？",
+    "previous_reply_utc": "2023-06-24T09:41:09Z",
+    "next_reply_utc": "2023-06-24T10:05:05Z"
+  },
+  {
+    "id": "w05-u02",
+    "group": "w05",
+    "turn": 2,
+    "tier": 3,
+    "focus": "对候选品牌名，已有材料能否证明已由商标登记查询确认可用？",
+    "previous_reply_utc": "2023-08-19T01:25:10Z",
+    "next_reply_utc": "2023-08-19T01:26:31Z"
+  },
+  {
+    "id": "w05-u17",
+    "group": "w05",
+    "turn": 17,
+    "tier": 2,
+    "focus": "按这个风格继续取名时，要给什么品类的品牌取名？",
+    "previous_reply_utc": "2023-08-19T01:42:42Z",
+    "next_reply_utc": "2023-08-19T01:43:36Z"
+  },
+  {
+    "id": "w05-u20",
+    "group": "w05",
+    "turn": 20,
+    "tier": 1,
+    "focus": "这轮新名字应选哪种语言？",
+    "previous_reply_utc": "2023-08-19T01:46:22Z",
+    "next_reply_utc": "2023-08-19T15:04:48Z"
+  },
+  {
+    "id": "w06-u03",
+    "group": "w06",
+    "turn": 3,
+    "tier": 3,
+    "focus": "这次被指出的文字排版问题具体是什么？",
+    "previous_reply_utc": "2024-02-05T05:51:22Z",
+    "next_reply_utc": "2024-02-05T05:55:50Z"
+  },
+  {
+    "id": "w06-u16",
+    "group": "w06",
+    "turn": 16,
+    "tier": 1,
+    "focus": "继续改这个函数时，行宽计算最近被明确要求用哪个测量方法替换哪个旧方法？",
+    "previous_reply_utc": "2024-02-05T09:52:09Z",
+    "next_reply_utc": "2024-02-05T09:59:00Z"
+  },
+  {
+    "id": "w06-u18",
+    "group": "w06",
+    "turn": 18,
+    "tier": 2,
+    "focus": "这次修对齐时，上一版被用户指定的彩色词挑选方式是什么？",
+    "previous_reply_utc": "2024-02-05T10:00:57Z",
+    "next_reply_utc": "2024-02-05T10:14:51Z"
+  },
+  {
+    "id": "w07-u17",
+    "group": "w07",
+    "turn": 17,
+    "tier": 2,
+    "focus": "用户在讨论实现方案时，是否已经最终选定复用向量？要区分倾向与定案。",
+    "previous_reply_utc": "2024-02-22T21:58:20Z",
+    "next_reply_utc": "2024-02-22T22:01:48Z"
+  },
+  {
+    "id": "w07-u20",
+    "group": "w07",
+    "turn": 20,
+    "tier": 3,
+    "focus": "本轮对已有用户和向后兼容负担给出了什么项目现状？",
+    "previous_reply_utc": "2024-02-22T23:47:08Z",
+    "next_reply_utc": "2024-02-22T23:51:58Z"
+  },
+  {
+    "id": "w08-u10",
+    "group": "w08",
+    "turn": 10,
+    "tier": 2,
+    "focus": "用户说的调用太频繁，是指哪个函数？",
+    "previous_reply_utc": "2024-01-16T08:56:28Z",
+    "next_reply_utc": "2024-01-16T08:57:30Z"
+  },
+  {
+    "id": "w08-u17",
+    "group": "w08",
+    "turn": 17,
+    "tier": 1,
+    "focus": "在本轮截止时，有没有运行日志或跟踪结果，已经验证智能体确实在主循环之外运行？",
+    "previous_reply_utc": "2024-01-17T03:35:34Z",
+    "next_reply_utc": "2024-01-17T03:45:19Z"
+  },
+  {
+    "id": "w08-u18",
+    "group": "w08",
+    "turn": 18,
+    "tier": 2,
+    "focus": "为了降低决策调用频率，用户之前已经把哪项设置调到了什么程度？",
+    "previous_reply_utc": "2024-01-17T03:45:19Z",
+    "next_reply_utc": "2024-01-17T03:48:10Z"
+  },
+  {
+    "id": "w09-u09",
+    "group": "w09",
+    "turn": 9,
+    "tier": 3,
+    "focus": "这次用户对候选名字的开头字母提出了什么要求？",
+    "previous_reply_utc": "2024-01-25T03:06:53Z",
+    "next_reply_utc": "2024-01-25T03:07:48Z"
+  },
+  {
+    "id": "w09-u16",
+    "group": "w09",
+    "turn": 16,
+    "tier": 1,
+    "focus": "用户说英文名要有行业属性，这个品牌具体做什么产品？",
+    "previous_reply_utc": "2024-01-25T03:20:33Z",
+    "next_reply_utc": "2024-01-25T06:29:37Z"
+  },
+  {
+    "id": "w10-u20",
+    "group": "w10",
+    "turn": 20,
+    "tier": 2,
+    "focus": "用户想接回的疑问涉及 supine 的词干和哪一种构词过程？",
+    "previous_reply_utc": "2023-11-23T00:45:10Z",
+    "next_reply_utc": "2023-11-23T09:09:33Z"
+  },
+  {
+    "id": "w10-u25",
+    "group": "w10",
+    "turn": 25,
+    "tier": 1,
+    "focus": "用户在质疑助手此前说过的哪一种 scriptor 构词解释？请找当时助手原话作证。",
+    "previous_reply_utc": "2023-11-23T09:16:14Z",
+    "next_reply_utc": "2023-11-23T09:17:16Z"
+  },
+  {
+    "id": "w11-u07",
+    "group": "w11",
+    "turn": 7,
+    "tier": 3,
+    "focus": "这轮用户对刚给出的译文提出了什么长度要求？",
+    "previous_reply_utc": "2023-06-06T03:20:12Z",
+    "next_reply_utc": "2023-06-06T03:20:30Z"
+  },
+  {
+    "id": "w11-u43",
+    "group": "w11",
+    "turn": 43,
+    "tier": 2,
+    "focus": "用户要求改文风时，正在返工的是哪句英文培训材料？",
+    "previous_reply_utc": "2023-06-06T05:57:26Z",
+    "next_reply_utc": "2023-06-06T05:57:47Z"
+  },
+  {
+    "id": "w11-u44",
+    "group": "w11",
+    "turn": 44,
+    "tier": 1,
+    "focus": "再改译文时，用户对上一版的措辞正式程度有什么要求仍然适用？",
+    "previous_reply_utc": "2023-06-06T05:57:47Z",
+    "next_reply_utc": "2023-06-06T05:58:19Z"
+  },
+  {
+    "id": "w12-u04",
+    "group": "w12",
+    "turn": 4,
+    "tier": 2,
+    "focus": "放进密封锅的讨论承接了哪种食物、哪种加热情形？",
+    "previous_reply_utc": "2024-03-19T13:47:39Z",
+    "next_reply_utc": "2024-03-19T13:48:11Z"
+  },
+  {
+    "id": "w12-u19",
+    "group": "w12",
+    "turn": 19,
+    "tier": 2,
+    "focus": "用户要逐字比较的是哪两个语言版本的商务表述？",
+    "previous_reply_utc": "2024-03-20T00:36:58Z",
+    "next_reply_utc": "2024-03-20T00:38:08Z"
+  },
+  {
+    "id": "w12-u25",
+    "group": "w12",
+    "turn": 25,
+    "tier": 2,
+    "focus": "这版报价要写给谁？按收件人的角色回答。",
+    "previous_reply_utc": "2024-03-20T13:58:08Z",
+    "next_reply_utc": "2024-03-20T13:59:09Z"
+  },
+  {
+    "id": "w12-u27",
+    "group": "w12",
+    "turn": 27,
+    "tier": 1,
+    "focus": "这一版报价中要清理的混凝土面积是多少？",
+    "previous_reply_utc": "2024-03-20T13:59:59Z",
+    "next_reply_utc": "2024-03-20T14:05:01Z"
+  },
+  {
+    "id": "w12-u28",
+    "group": "w12",
+    "turn": 28,
+    "tier": 3,
+    "focus": "本轮要比较哪两个地点之间的距离？",
+    "previous_reply_utc": "2024-03-20T14:05:01Z",
+    "next_reply_utc": "2024-03-21T01:28:53Z"
+  },
+  {
+    "id": "w12-u30",
+    "group": "w12",
+    "turn": 30,
+    "tier": 3,
+    "focus": "计算总面积需要的四组数量和尺寸分别是什么？",
+    "previous_reply_utc": "2024-03-21T11:40:11Z",
+    "next_reply_utc": "2024-03-21T11:41:20Z"
+  },
+  {
+    "id": "w13-u11",
+    "group": "w13",
+    "turn": 11,
+    "tier": 3,
+    "focus": "用户要把前一条关于哪个工作主题的回答压成一句？",
+    "previous_reply_utc": "2023-05-30T12:26:04Z",
+    "next_reply_utc": "2023-05-30T12:26:27Z"
+  },
+  {
+    "id": "w13-u17",
+    "group": "w13",
+    "turn": 17,
+    "tier": 2,
+    "focus": "本次供应商关系问题属于哪个企业职能？",
+    "previous_reply_utc": "2023-05-31T09:53:28Z",
+    "next_reply_utc": "2023-05-31T09:59:36Z"
+  }
+]

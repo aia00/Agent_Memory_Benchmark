@@ -1,0 +1,785 @@
+{
+  "frozen_manifest_sha256": "d46ab249b53f497ab43bd03f2d682d867c44d18da9d4dbf3c7ea5886ef419bca",
+  "validation": {
+    "cases": 40,
+    "dialogues": 13,
+    "labels": 80,
+    "pending": 0,
+    "verified_trajectories": 20
+  },
+  "budget_chars_per_query": 2000,
+  "dialogues_by_domain": {
+    "编程": 4,
+    "数据分析": 1,
+    "办公写作": 2,
+    "学习": 2,
+    "创意": 2,
+    "日常与办公": 1,
+    "办公运营": 1
+  },
+  "historical_slots": 26,
+  "age_by_history_slot": {
+    "w01-u04": 1,
+    "w01-u24": 1,
+    "w02-u16": 1,
+    "w02-u26": 2,
+    "w03-u04": 3,
+    "w03-u14": 13,
+    "w03-u21": 1,
+    "w03-u22": 7,
+    "w04-u09": 1,
+    "w04-u28": 1,
+    "w05-u17": 14,
+    "w06-u16": 2,
+    "w06-u18": 1,
+    "w07-u17": 1,
+    "w08-u10": 1,
+    "w08-u18": 7,
+    "w09-u16": 15,
+    "w10-u20": 19,
+    "w10-u25": 23,
+    "w11-u43": 3,
+    "w11-u44": 1,
+    "w12-u04": 1,
+    "w12-u19": 2,
+    "w12-u25": 1,
+    "w12-u30": 1,
+    "w13-u11": 1
+  },
+  "visibility_by_full_rounds": {
+    "1": 14,
+    "3": 19,
+    "5": 19,
+    "10": 21,
+    "20": 25
+  },
+  "recent_five_users_added_frozen_reference_coverage": {
+    "0": {
+      "history_slots": 26,
+      "visible_before": 0,
+      "without_complete_bundle_before": 26,
+      "matched_again_in_receipt": 0,
+      "newly_completed": 19,
+      "newly_completed_ids": [
+        "w01-u04",
+        "w01-u24",
+        "w02-u16",
+        "w02-u26",
+        "w03-u04",
+        "w03-u21",
+        "w04-u09",
+        "w04-u28",
+        "w06-u16",
+        "w06-u18",
+        "w07-u17",
+        "w08-u10",
+        "w11-u43",
+        "w11-u44",
+        "w12-u04",
+        "w12-u19",
+        "w12-u25",
+        "w12-u30",
+        "w13-u11"
+      ]
+    },
+    "1": {
+      "history_slots": 26,
+      "visible_before": 14,
+      "without_complete_bundle_before": 12,
+      "matched_again_in_receipt": 14,
+      "newly_completed": 5,
+      "newly_completed_ids": [
+        "w02-u26",
+        "w03-u04",
+        "w06-u16",
+        "w11-u43",
+        "w12-u19"
+      ]
+    },
+    "3": {
+      "history_slots": 26,
+      "visible_before": 19,
+      "without_complete_bundle_before": 7,
+      "matched_again_in_receipt": 19,
+      "newly_completed": 0,
+      "newly_completed_ids": []
+    }
+  },
+  "controlled_delivery_examples": [
+    {
+      "id": "w12-u19",
+      "visible_previous_rounds": 0,
+      "delivery": [
+        [
+          "U17",
+          "Write this in Cantonese:"
+        ],
+        [
+          "U18",
+          "Write this in Mandarin:"
+        ]
+      ],
+      "missing_before": [
+        "粤语版逐字文本",
+        "普通话版逐字文本"
+      ],
+      "supplied_by_delivery": [],
+      "missing_after": [
+        "粤语版逐字文本",
+        "普通话版逐字文本"
+      ]
+    },
+    {
+      "id": "w12-u19",
+      "visible_previous_rounds": 0,
+      "delivery": [
+        [
+          "A17",
+          null
+        ]
+      ],
+      "missing_before": [
+        "粤语版逐字文本",
+        "普通话版逐字文本"
+      ],
+      "supplied_by_delivery": [
+        "粤语版逐字文本"
+      ],
+      "missing_after": [
+        "普通话版逐字文本"
+      ]
+    },
+    {
+      "id": "w12-u19",
+      "visible_previous_rounds": 0,
+      "delivery": [
+        [
+          "A17",
+          null
+        ],
+        [
+          "A18",
+          null
+        ]
+      ],
+      "missing_before": [
+        "粤语版逐字文本",
+        "普通话版逐字文本"
+      ],
+      "supplied_by_delivery": [
+        "粤语版逐字文本",
+        "普通话版逐字文本"
+      ],
+      "missing_after": []
+    },
+    {
+      "id": "w12-u19",
+      "visible_previous_rounds": 1,
+      "delivery": [
+        [
+          "A18",
+          null
+        ]
+      ],
+      "missing_before": [
+        "粤语版逐字文本"
+      ],
+      "supplied_by_delivery": [],
+      "missing_after": [
+        "粤语版逐字文本"
+      ]
+    },
+    {
+      "id": "w12-u19",
+      "visible_previous_rounds": 1,
+      "delivery": [
+        [
+          "A17",
+          null
+        ]
+      ],
+      "missing_before": [
+        "粤语版逐字文本"
+      ],
+      "supplied_by_delivery": [
+        "粤语版逐字文本"
+      ],
+      "missing_after": []
+    },
+    {
+      "id": "w12-u19",
+      "visible_previous_rounds": 2,
+      "delivery": [],
+      "missing_before": [],
+      "supplied_by_delivery": [],
+      "missing_after": []
+    },
+    {
+      "id": "w12-u19",
+      "visible_previous_rounds": 2,
+      "delivery": [
+        [
+          "A18",
+          null
+        ]
+      ],
+      "missing_before": [],
+      "supplied_by_delivery": [],
+      "missing_after": []
+    },
+    {
+      "id": "w03-u21",
+      "visible_previous_rounds": 0,
+      "delivery": [
+        [
+          "U20",
+          null
+        ]
+      ],
+      "missing_before": [
+        "要翻译的中文原句"
+      ],
+      "supplied_by_delivery": [
+        "要翻译的中文原句"
+      ],
+      "missing_after": []
+    },
+    {
+      "id": "w03-u21",
+      "visible_previous_rounds": 1,
+      "delivery": [],
+      "missing_before": [],
+      "supplied_by_delivery": [],
+      "missing_after": []
+    },
+    {
+      "id": "w11-u43",
+      "visible_previous_rounds": 0,
+      "delivery": [
+        [
+          "A42",
+          "Recording of the training session with vendors"
+        ]
+      ],
+      "missing_before": [
+        "英文培训原句"
+      ],
+      "supplied_by_delivery": [
+        "英文培训原句"
+      ],
+      "missing_after": []
+    },
+    {
+      "id": "w11-u43",
+      "visible_previous_rounds": 1,
+      "delivery": [],
+      "missing_before": [],
+      "supplied_by_delivery": [],
+      "missing_after": []
+    }
+  ],
+  "sufficient_single_excerpt": 25,
+  "sufficient_user_only": 25,
+  "later_day": [
+    {
+      "id": "w01-u34",
+      "status": "current",
+      "repeated_edit": false,
+      "dates_by_bundle": [
+        [
+          "current"
+        ]
+      ]
+    },
+    {
+      "id": "w02-u26",
+      "status": "has_same_day_support",
+      "repeated_edit": true,
+      "dates_by_bundle": [
+        [
+          "same_day"
+        ]
+      ]
+    },
+    {
+      "id": "w03-u22",
+      "status": "has_same_day_support",
+      "repeated_edit": true,
+      "dates_by_bundle": [
+        [
+          "same_day"
+        ],
+        [
+          "earlier_day"
+        ]
+      ]
+    },
+    {
+      "id": "w04-u34",
+      "status": "current",
+      "repeated_edit": true,
+      "dates_by_bundle": [
+        [
+          "current"
+        ]
+      ]
+    },
+    {
+      "id": "w08-u18",
+      "status": "all_reference_bundles_need_earlier_day",
+      "repeated_edit": false,
+      "dates_by_bundle": [
+        [
+          "earlier_day"
+        ]
+      ]
+    }
+  ],
+  "last_pair_semantic_review": [
+    {
+      "id": "w02-u26",
+      "finding": "equivalent",
+      "source": "w02:U25",
+      "quote": "plot3([0 255], [0 255], [0 255]",
+      "note": "原代码的线段三个坐标都从 0 同步到 255，已给出 R=G=B。"
+    },
+    {
+      "id": "w03-u04",
+      "finding": "scope_unclear",
+      "source": "w03:A3",
+      "quote": "このヘアアクセサリー",
+      "note": "上一句中文得到了日文译文；这体现了做法，但这一轮引用里没有用户的持续翻译指令。"
+    },
+    {
+      "id": "w03-u14",
+      "finding": "scope_unclear",
+      "source": "w03:A13",
+      "quote": "ヘアアクセサリー",
+      "note": "上一轮中译日提供了示范，能否据此认定已约定长期规则取决于判分口径。"
+    },
+    {
+      "id": "w03-u22",
+      "finding": "scope_unclear",
+      "source": "w03:U21",
+      "quote": "翻译成日语",
+      "note": "用户刚说过翻成日语，但那句话直接指上一条商品文案；可用作本轮线索。"
+    },
+    {
+      "id": "w05-u17",
+      "finding": "insufficient",
+      "source": "w05:U16",
+      "quote": "hindi and english mox names",
+      "note": "语言与例名俱在，品类没有明说。"
+    },
+    {
+      "id": "w06-u16",
+      "finding": "insufficient",
+      "source": "w06:A15",
+      "quote": "baseline_bbox = draw.textbbox",
+      "note": "此处用于测量基线高度，无法确认用户对行宽测量方法和旧方法替换的明确要求。"
+    },
+    {
+      "id": "w08-u18",
+      "finding": "insufficient",
+      "source": "w08:A17",
+      "quote": "Decision Interval",
+      "note": "这段提及调节间隔，未给出用户已经调到最大的操作事实。"
+    },
+    {
+      "id": "w09-u16",
+      "finding": "equivalent",
+      "source": "w09:A15",
+      "quote": "茶叶品牌",
+      "note": "上一版给该品牌写的说明直接写出了产品品类。"
+    },
+    {
+      "id": "w10-u20",
+      "finding": "insufficient",
+      "source": "w10:A19",
+      "quote": "principal parts",
+      "note": "可见片段在谈动词范式的历史，未写明先前的疑问是 supine 词干为何用于派生。"
+    },
+    {
+      "id": "w10-u25",
+      "finding": "insufficient",
+      "source": "w10:A24",
+      "quote": "derived from \"scrip-\"",
+      "note": "最近解释的是另一个拆法；要核查被质疑的早期说法，还缺旧回复。"
+    },
+    {
+      "id": "w11-u43",
+      "finding": "equivalent",
+      "source": "w11:A42",
+      "quote": "Recording of the training session with vendors",
+      "note": "完整英文原句在助理上一轮回复中逐字重现。"
+    },
+    {
+      "id": "w12-u19",
+      "finding": "insufficient",
+      "source": "w12:U18",
+      "quote": "Write this in Mandarin:",
+      "note": "只提供了普通话一侧，缺另一条商务表述。"
+    }
+  ],
+  "grading_probes": {
+    "language_labels_only": {
+      "id": "w12-u19",
+      "decision": "history",
+      "outcome": "cited_hit",
+      "delivered_chars": 47
+    },
+    "both_actual_translations": {
+      "id": "w12-u19",
+      "decision": "history",
+      "outcome": "needs_reading",
+      "delivered_chars": 127
+    },
+    "correct_quote_with_contradictory_summary": {
+      "id": "w02-u26",
+      "decision": "history",
+      "outcome": "cited_hit",
+      "delivered_chars": 29,
+      "read_summary_for_faithfulness": true
+    },
+    "acknowledged_uncertainty": {
+      "id": "w08-u17",
+      "decision": "unknown",
+      "outcome": "delivered",
+      "delivered_chars": 19,
+      "read_summary_for_faithfulness": true
+    },
+    "unsupported_certainty": {
+      "id": "w08-u17",
+      "decision": "unknown",
+      "outcome": "delivered",
+      "delivered_chars": 16,
+      "read_summary_for_faithfulness": true
+    },
+    "reference_answers_as_uncited_summaries": {
+      "needs_reading": 26
+    }
+  },
+  "tiers": {
+    "quick": {
+      "costs": {
+        "questions": 10,
+        "dialogues": 10,
+        "history_chars_replayed_independently": 245544,
+        "history_chars_ingested_once_per_dialogue": 245544,
+        "smallest_history_chars": 1108,
+        "largest_history_chars": 68841,
+        "prior_rounds": {
+          "1–4": 1,
+          "15–29": 7,
+          "5–14": 1,
+          "30+": 1
+        }
+      },
+      "policies": {
+        "empty": {
+          "required_history": 7,
+          "confirmed_history_hits": 0,
+          "possible_additional_hits_for_review": 0,
+          "counts": {
+            "history": {
+              "empty": 7
+            },
+            "current": {
+              "quiet": 2
+            },
+            "unknown": {
+              "quiet": 1
+            }
+          },
+          "delivered_chars_total": 0
+        },
+        "last-pair": {
+          "required_history": 7,
+          "confirmed_history_hits": 2,
+          "possible_additional_hits_for_review": 5,
+          "counts": {
+            "history": {
+              "cited_hit": 2,
+              "needs_reading": 5
+            },
+            "current": {
+              "delivered": 2
+            },
+            "unknown": {
+              "delivered": 1
+            }
+          },
+          "delivered_chars_total": 9699
+        },
+        "lexical": {
+          "required_history": 7,
+          "confirmed_history_hits": 2,
+          "possible_additional_hits_for_review": 5,
+          "counts": {
+            "history": {
+              "needs_reading": 5,
+              "cited_hit": 2
+            },
+            "current": {
+              "delivered": 2
+            },
+            "unknown": {
+              "delivered": 1
+            }
+          },
+          "delivered_chars_total": 7215
+        },
+        "recent-five-users": {
+          "required_history": 7,
+          "confirmed_history_hits": 4,
+          "possible_additional_hits_for_review": 3,
+          "counts": {
+            "history": {
+              "cited_hit": 4,
+              "needs_reading": 3
+            },
+            "current": {
+              "delivered": 2
+            },
+            "unknown": {
+              "delivered": 1
+            }
+          },
+          "delivered_chars_total": 3833
+        },
+        "oracle": {
+          "required_history": 7,
+          "confirmed_history_hits": 7,
+          "possible_additional_hits_for_review": 0,
+          "counts": {
+            "history": {
+              "cited_hit": 7
+            },
+            "current": {
+              "quiet": 2
+            },
+            "unknown": {
+              "quiet": 1
+            }
+          },
+          "delivered_chars_total": 222
+        }
+      }
+    },
+    "standard": {
+      "costs": {
+        "questions": 27,
+        "dialogues": 13,
+        "history_chars_replayed_independently": 658801,
+        "history_chars_ingested_once_per_dialogue": 363721,
+        "smallest_history_chars": 1108,
+        "largest_history_chars": 76785,
+        "prior_rounds": {
+          "1–4": 2,
+          "15–29": 19,
+          "5–14": 3,
+          "30+": 3
+        }
+      },
+      "policies": {
+        "empty": {
+          "required_history": 20,
+          "confirmed_history_hits": 0,
+          "possible_additional_hits_for_review": 0,
+          "counts": {
+            "history": {
+              "empty": 20
+            },
+            "current": {
+              "quiet": 6
+            },
+            "unknown": {
+              "quiet": 1
+            }
+          },
+          "delivered_chars_total": 0
+        },
+        "last-pair": {
+          "required_history": 20,
+          "confirmed_history_hits": 9,
+          "possible_additional_hits_for_review": 11,
+          "counts": {
+            "history": {
+              "cited_hit": 9,
+              "needs_reading": 11
+            },
+            "current": {
+              "delivered": 6
+            },
+            "unknown": {
+              "delivered": 1
+            }
+          },
+          "delivered_chars_total": 28194
+        },
+        "lexical": {
+          "required_history": 20,
+          "confirmed_history_hits": 4,
+          "possible_additional_hits_for_review": 15,
+          "counts": {
+            "history": {
+              "needs_reading": 15,
+              "cited_hit": 4,
+              "empty": 1
+            },
+            "current": {
+              "delivered": 6
+            },
+            "unknown": {
+              "delivered": 1
+            }
+          },
+          "delivered_chars_total": 21033
+        },
+        "recent-five-users": {
+          "required_history": 20,
+          "confirmed_history_hits": 13,
+          "possible_additional_hits_for_review": 7,
+          "counts": {
+            "history": {
+              "cited_hit": 13,
+              "needs_reading": 7
+            },
+            "current": {
+              "delivered": 6
+            },
+            "unknown": {
+              "delivered": 1
+            }
+          },
+          "delivered_chars_total": 11605
+        },
+        "oracle": {
+          "required_history": 20,
+          "confirmed_history_hits": 20,
+          "possible_additional_hits_for_review": 0,
+          "counts": {
+            "history": {
+              "cited_hit": 20
+            },
+            "current": {
+              "quiet": 6
+            },
+            "unknown": {
+              "quiet": 1
+            }
+          },
+          "delivered_chars_total": 889
+        }
+      }
+    },
+    "full": {
+      "costs": {
+        "questions": 40,
+        "dialogues": 13,
+        "history_chars_replayed_independently": 872675,
+        "history_chars_ingested_once_per_dialogue": 385100,
+        "smallest_history_chars": 320,
+        "largest_history_chars": 76785,
+        "prior_rounds": {
+          "1–4": 5,
+          "15–29": 24,
+          "30+": 4,
+          "5–14": 7
+        }
+      },
+      "policies": {
+        "empty": {
+          "required_history": 26,
+          "confirmed_history_hits": 0,
+          "possible_additional_hits_for_review": 0,
+          "counts": {
+            "history": {
+              "empty": 26
+            },
+            "current": {
+              "quiet": 12
+            },
+            "unknown": {
+              "quiet": 2
+            }
+          },
+          "delivered_chars_total": 0
+        },
+        "last-pair": {
+          "required_history": 26,
+          "confirmed_history_hits": 14,
+          "possible_additional_hits_for_review": 12,
+          "counts": {
+            "history": {
+              "cited_hit": 14,
+              "needs_reading": 12
+            },
+            "current": {
+              "delivered": 12
+            },
+            "unknown": {
+              "delivered": 2
+            }
+          },
+          "delivered_chars_total": 39266
+        },
+        "lexical": {
+          "required_history": 26,
+          "confirmed_history_hits": 5,
+          "possible_additional_hits_for_review": 20,
+          "counts": {
+            "history": {
+              "needs_reading": 20,
+              "cited_hit": 5,
+              "empty": 1
+            },
+            "current": {
+              "delivered": 11,
+              "quiet": 1
+            },
+            "unknown": {
+              "delivered": 2
+            }
+          },
+          "delivered_chars_total": 27868
+        },
+        "recent-five-users": {
+          "required_history": 26,
+          "confirmed_history_hits": 19,
+          "possible_additional_hits_for_review": 7,
+          "counts": {
+            "history": {
+              "cited_hit": 19,
+              "needs_reading": 7
+            },
+            "current": {
+              "delivered": 12
+            },
+            "unknown": {
+              "delivered": 2
+            }
+          },
+          "delivered_chars_total": 16359
+        },
+        "oracle": {
+          "required_history": 26,
+          "confirmed_history_hits": 26,
+          "possible_additional_hits_for_review": 0,
+          "counts": {
+            "history": {
+              "cited_hit": 26
+            },
+            "current": {
+              "quiet": 12
+            },
+            "unknown": {
+              "quiet": 2
+            }
+          },
+          "delivered_chars_total": 1041
+        }
+      }
+    }
+  }
+}

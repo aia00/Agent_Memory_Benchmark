@@ -1,0 +1,70 @@
+{
+  "revision": "f12f35c1a0a6084770f68fa40a6167d36b1984e1",
+  "groups": [
+    {
+      "group": "w01",
+      "row": 719499,
+      "verified_messages": 67
+    },
+    {
+      "group": "w02",
+      "row": 707565,
+      "verified_messages": 51
+    },
+    {
+      "group": "w03",
+      "row": 379055,
+      "verified_messages": 43
+    },
+    {
+      "group": "w04",
+      "row": 243397,
+      "verified_messages": 67
+    },
+    {
+      "group": "w05",
+      "row": 370438,
+      "verified_messages": 39
+    },
+    {
+      "group": "w06",
+      "row": 672989,
+      "verified_messages": 35
+    },
+    {
+      "group": "w07",
+      "row": 696742,
+      "verified_messages": 39
+    },
+    {
+      "group": "w08",
+      "row": 657828,
+      "verified_messages": 35
+    },
+    {
+      "group": "w09",
+      "row": 664242,
+      "verified_messages": 31
+    },
+    {
+      "group": "w10",
+      "row": 556169,
+      "verified_messages": 49
+    },
+    {
+      "group": "w11",
+      "row": 172826,
+      "verified_messages": 87
+    },
+    {
+      "group": "w12",
+      "row": 754351,
+      "verified_messages": 59
+    },
+    {
+      "group": "w13",
+      "row": 153547,
+      "verified_messages": 33
+    }
+  ]
+}

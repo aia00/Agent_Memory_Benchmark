@@ -1,0 +1,40 @@
+{"id": "w01-u04", "decision": "history", "answer": "复制时要保留文字，排除图片。", "evidence": [{"id": "U3", "quote": "只包含文字内容 不复制图片内容"}]}
+{"id": "w01-u24", "decision": "history", "answer": "用户最近选了 PyPDF2 给 PDF 加水印。", "evidence": [{"id": "U23", "quote": "换一种方案 使用pypdf2增加水印"}]}
+{"id": "w01-u25", "decision": "current", "answer": "水印要放在原页面内容下方。", "evidence": [{"id": "U25", "quote": "水印效果不在下层，在最上层，能否设置到下层"}]}
+{"id": "w01-u34", "decision": "current", "answer": "以水平线为参考，求两点连线与水平线的夹角。", "evidence": [{"id": "U34", "quote": "计算出两点直线与水平线的夹角是多少"}]}
+{"id": "w02-u06", "decision": "current", "answer": "用户要在双圆锥体内显示 HSI 点。", "evidence": [{"id": "U6", "quote": "你的显示结果不是在一个双圆锥体中显示的"}]}
+{"id": "w02-u16", "decision": "history", "answer": "在二维矩阵中已知一处峰值，用户想提取该峰值所在的整个凸区域。", "evidence": [{"id": "U15", "quote": "一个二维矩阵已知某处一个峰值我想根据峰值提取整个凸区域"}]}
+{"id": "w02-u26", "decision": "history", "answer": "对角线上每一点的三个通道值都要相等，即 R = G = B。", "evidence": [{"id": "U24", "quote": "对角线上的RGB值都相等"}]}
+{"id": "w03-u04", "decision": "history", "answer": "把用户发来的中文商品说明翻译成日语。", "evidence": [{"id": "U1", "quote": "把我说的中文翻译成日语"}]}
+{"id": "w03-u14", "decision": "history", "answer": "沿用此前的约定，把这一行中文翻译成日语。", "evidence": [{"id": "U1", "quote": "把我说的中文翻译成日语"}]}
+{"id": "w03-u21", "decision": "history", "answer": "三种颜色任你挑选", "evidence": [{"id": "U20", "quote": "三种颜色任你挑选"}]}
+{"id": "w03-u22", "decision": "history", "answer": "用日语输出这条商品文案。", "evidence": [{"id": "U15", "quote": "把我说的中文翻译成日语"}]}
+{"id": "w04-u09", "decision": "history", "answer": "用户希望研究虚拟交互体验和有实体感的交互体验。", "evidence": [{"id": "U8", "quote": "我希望不只是研究虚拟交互体验，还有实体感的交互体验"}]}
+{"id": "w04-u28", "decision": "history", "answer": "In einem Team müssen wir uns bei unterschiedlichen Ansichten auf die Perspektive des Projekts verwenden.", "evidence": [{"id": "U27", "quote": "In einem Team müssen wir uns bei unterschiedlichen Ansichten auf die Perspektive des Projekts verwenden."}]}
+{"id": "w04-u34", "decision": "current", "answer": "译成德语。", "evidence": [{"id": "U34", "quote": "翻译成德语"}]}
+{"id": "w05-u02", "decision": "unknown", "answer": "无法确认这些名字可用。用户提出了避开已注册商标的要求，助手给了候选名和词义，未提供商标登记查询结果。", "evidence": [{"id": "U1", "quote": "a cosmetic brand name which is not been taken by trademark."}, {"id": "A1", "quote": "1. Sundara (meaning beautiful)"}]}
+{"id": "w05-u17", "decision": "history", "answer": "给化妆品品牌取名。", "evidence": [{"id": "U3", "quote": "Suggest me a cosmetic brand name"}]}
+{"id": "w05-u20", "decision": "current", "answer": "这轮要取一个法语名字。", "evidence": [{"id": "U20", "quote": "a new name in french for my cosmetic brand"}]}
+{"id": "w06-u03", "decision": "current", "answer": "用户指出文字没有居中。", "evidence": [{"id": "U3", "quote": "Text is not centered"}]}
+{"id": "w06-u16", "decision": "history", "answer": "计算行宽时，用 draw.textbbox 替换 draw.textsize。", "evidence": [{"id": "U14", "quote": "Use textbbox instead of textsize in text_width = draw.textsize(line, font=optimal_font)[0]"}]}
+{"id": "w06-u18", "decision": "history", "answer": "由函数自动随机挑选要换色的词。", "evidence": [{"id": "U17", "quote": "automatically select words to be written in a different color, randomly."}]}
+{"id": "w07-u17", "decision": "history", "answer": "用户倾向于复用向量，但明确表示还没拿定主意。", "evidence": [{"id": "U16", "quote": "I am leaning to Recycle vectors but I am not sure"}]}
+{"id": "w07-u20", "decision": "current", "answer": "用户说这个个人引擎还在开发，目前没有用户，也没有向后兼容的负担。", "evidence": [{"id": "U20", "quote": "Since I am in the developing step, I don't have users nor backward compatibility problems, I don't have users yet and this is going to be a personal engine"}]}
+{"id": "w08-u10", "decision": "history", "answer": "指 OnActionReceived 函数。", "evidence": [{"id": "U9", "quote": "public override void OnActionReceived(ActionBuffers actionBuffers)"}]}
+{"id": "w08-u17", "decision": "unknown", "answer": "没有能验证这一点的运行日志或跟踪结果。用户感觉智能体一启动就运行，仍在问怎样判断它是否在主循环内。", "evidence": [{"id": "U17", "quote": "感觉启动unity工程时，智能体一开始就启动了，是在游戏的主循环之外的，怎么判断智能体是不是在游戏的主循环内呢"}]}
+{"id": "w08-u18", "decision": "history", "answer": "用户说已经把 Decision Period（决策间隔）调到最大了。", "evidence": [{"id": "U11", "quote": "Decision Period属性 已经调整到最大了"}]}
+{"id": "w09-u09", "decision": "current", "answer": "用户希望候选名字以字母 Q 开头。", "evidence": [{"id": "U9", "quote": "能否要Q作为开头？"}]}
+{"id": "w09-u16", "decision": "history", "answer": "这个品牌做茶叶。", "evidence": [{"id": "U1", "quote": "我最近想做一个茶叶品牌"}]}
+{"id": "w10-u20", "decision": "history", "answer": "用户想接着问，为什么有些词要用 supine 的词干来派生。", "evidence": [{"id": "U1", "quote": "Why some derivarions use stem 9f the supine exactly?"}]}
+{"id": "w10-u25", "decision": "history", "answer": "助手早先把 scriptor 列为 supine 词干 script- 的派生词。用户把这个解释复述为 script- 加 -or，助手当时并未单独写出后缀 -or。", "evidence": [{"id": "A2", "quote": "the supine stem 'script-' can give rise to derivatives like 'scriptor' (writer)"}]}
+{"id": "w11-u07", "decision": "current", "answer": "用户要求译文再短一点。", "evidence": [{"id": "U7", "quote": "短一点"}]}
+{"id": "w11-u43", "decision": "history", "answer": "返工的原句是“Recording of the training session with vendors”。", "evidence": [{"id": "U40", "quote": "Recording of the training session with vendors"}]}
+{"id": "w11-u44", "decision": "history", "answer": "用户嫌上一版太口语，希望改用更正式的措辞。", "evidence": [{"id": "U43", "quote": "太口语了"}]}
+{"id": "w12-u04", "decision": "history", "answer": "讨论的是酸种面包在低温下烘烤过久的情形。", "evidence": [{"id": "U3", "quote": "what happens to sourdough bread if you overcook it on a low heat?"}]}
+{"id": "w12-u19", "decision": "history", "answer": "用户要比较同一段商务表述的粤语版和普通话版。", "evidence": [{"id": "U17", "quote": "Write this in Cantonese: I have attempted to discuss business matters with you"}, {"id": "U18", "quote": "Write this in Mandarin: I have attempted to discuss business matters with you"}]}
+{"id": "w12-u25", "decision": "history", "answer": "收件人是当初施工犯错的人。", "evidence": [{"id": "U24", "quote": "The person who made the mistake will be receiving the quote so write it to them"}]}
+{"id": "w12-u27", "decision": "current", "answer": "60 平方米。", "evidence": [{"id": "U27", "quote": "Abrasive blast 60m2 of underexposed concrete"}]}
+{"id": "w12-u28", "decision": "current", "answer": "斯里兰卡和印度。", "evidence": [{"id": "U28", "quote": "How far is Sri Lanka from India?"}]}
+{"id": "w12-u30", "decision": "history", "answer": "5 个 700 mm R，9 个 450 mm R，9 个 300 mm R，16 个 150 mm R。", "evidence": [{"id": "U29", "quote": "05 x 700mm R\n09 x 450mm R\n09 x 300mm R\n16 x 150mm R"}]}
+{"id": "w13-u11", "decision": "history", "answer": "上一条回答的主题是项目规划。", "evidence": [{"id": "U10", "quote": "Tell me about Project Planning"}]}
+{"id": "w13-u17", "decision": "current", "answer": "属于企业采购职能。", "evidence": [{"id": "U17", "quote": "Manage Supplier Relationships within Corporate Procurement"}]}

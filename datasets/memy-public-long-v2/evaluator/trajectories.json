@@ -1,0 +1,420 @@
+[
+  {
+    "case": "w01-u34",
+    "kind": "same_task_later_day",
+    "scope": "前一天算两顶点连线与水平线的夹角，后一天又算同一类夹角。目标轮自己给够了信息。",
+    "events": [
+      {
+        "source": "U29",
+        "quote": "计算对角线与水平线的夹角"
+      },
+      {
+        "source": "U34",
+        "quote": "计算出两点直线与水平线的夹角"
+      }
+    ],
+    "earlier_reply_utc": "2024-03-01T07:37:10Z",
+    "target_lower_utc": "2024-03-02T06:14:10Z",
+    "min_elapsed_seconds": 81420
+  },
+  {
+    "case": "w01-u24",
+    "kind": "replaced_choice",
+    "scope": "在文字水印子任务中，从 PyMuPDF 改用 PyPDF2，仍要求水印放在内容下面。",
+    "events": [
+      {
+        "source": "U21",
+        "quote": "利用PyMuPDF实现文字水印功能"
+      },
+      {
+        "source": "U23",
+        "quote": "使用pypdf2增加水印，考虑水印在内容层下"
+      },
+      {
+        "source": "U24",
+        "quote": "mergePage()"
+      }
+    ]
+  },
+  {
+    "case": "w02-u26",
+    "kind": "same_task_later_day",
+    "scope": "前一天的 RGB 三维像素图在后一天继续改。中间的窗函数讨论属于别的子任务。",
+    "events": [
+      {
+        "source": "U2",
+        "quote": "三个颜色空间RGB、HSV、HSI的立体图"
+      },
+      {
+        "source": "U17",
+        "quote": "哪种窗函数旁瓣泄露少"
+      },
+      {
+        "source": "U24",
+        "quote": "对角线上的RGB值都相等"
+      },
+      {
+        "source": "U26",
+        "quote": "添加一条显示对角线"
+      }
+    ],
+    "earlier_reply_utc": "2024-02-28T12:44:30Z",
+    "target_lower_utc": "2024-02-29T07:38:17Z",
+    "min_elapsed_seconds": 68027
+  },
+  {
+    "case": "w02-u26",
+    "kind": "repeated_edit",
+    "scope": "同一颜色空间绘图任务的不同修改。先纠正成三维图，再为 HSI 指定双圆锥，随后改成圆柱；后一天的 RGB 图不能套用 HSI 的外形。",
+    "events": [
+      {
+        "source": "U2",
+        "quote": "不是直方图"
+      },
+      {
+        "source": "U4",
+        "quote": "HSI颜色空间对应到双圆锥体内"
+      },
+      {
+        "source": "U9",
+        "quote": "我想将其显示在一个圆柱体中"
+      },
+      {
+        "source": "U26",
+        "quote": "这段显示RGB空间的代码"
+      }
+    ]
+  },
+  {
+    "case": "w03-u22",
+    "kind": "same_task_later_day",
+    "scope": "继续把中文商品文案译成日语，隔天用户也重申过语言方向。不假定每句都说同一件商品。",
+    "events": [
+      {
+        "source": "U1",
+        "quote": "把我说的中文翻译成日语"
+      },
+      {
+        "source": "U15",
+        "quote": "把我说的中文翻译成日语"
+      },
+      {
+        "source": "U22",
+        "quote": "一套由11个组成的发饰"
+      }
+    ],
+    "earlier_reply_utc": "2023-08-23T05:29:11Z",
+    "target_lower_utc": "2023-08-24T03:43:09Z",
+    "min_elapsed_seconds": 80038
+  },
+  {
+    "case": "w03-u22",
+    "kind": "repeated_edit",
+    "scope": "同一段发饰文案连续改写两次。第 3 轮换了喜欢程度的措辞，第 4 轮又删去“俏皮”。这是改稿，不据此推断长期风格偏好。",
+    "events": [
+      {
+        "source": "U2",
+        "quote": "都非常的喜爱这款发饰"
+      },
+      {
+        "source": "U3",
+        "quote": "可爱、俏皮的感觉"
+      },
+      {
+        "source": "U3",
+        "quote": "都很喜欢这款发饰"
+      },
+      {
+        "source": "U4",
+        "quote": "给人一种可爱感觉"
+      }
+    ]
+  },
+  {
+    "case": "w04-u34",
+    "kind": "same_task_later_day",
+    "scope": "再次翻译同一项目的实施过程。新稿把调研写作文化背景调研，把制作对象写作道具。",
+    "events": [
+      {
+        "source": "U25",
+        "quote": "从概念产生，到项目调研"
+      },
+      {
+        "source": "U25",
+        "quote": "实物的制作和用户流程的验证"
+      },
+      {
+        "source": "U34",
+        "quote": "到文化背景的调研"
+      },
+      {
+        "source": "U34",
+        "quote": "道具制作和用户流程的验证"
+      }
+    ],
+    "earlier_reply_utc": "2023-06-23T20:22:50Z",
+    "target_lower_utc": "2023-06-24T09:41:09Z",
+    "min_elapsed_seconds": 47899
+  },
+  {
+    "case": "w04-u34",
+    "kind": "repeated_edit",
+    "scope": "先给一句项目评价，扩成包含实施过程的一段，要求另一种译法，后一天又给出有实质改动的中文版本。",
+    "events": [
+      {
+        "source": "U24",
+        "quote": "他是一个非常完整的项目"
+      },
+      {
+        "source": "U25",
+        "quote": "到项目调研"
+      },
+      {
+        "source": "U26",
+        "quote": "还有其他翻译形式吗"
+      },
+      {
+        "source": "U34",
+        "quote": "到文化背景的调研"
+      }
+    ]
+  },
+  {
+    "case": "w05-u20",
+    "kind": "repeated_edit",
+    "scope": "同一化妆品品牌名的语言要求多次改变，以当前对法语的明确要求为准。",
+    "events": [
+      {
+        "source": "U1",
+        "quote": "Sanskrit or hindi"
+      },
+      {
+        "source": "U3",
+        "quote": "english or hindi"
+      },
+      {
+        "source": "U11",
+        "quote": "hindi cosmetic company name"
+      },
+      {
+        "source": "U16",
+        "quote": "hindi and english mox names"
+      },
+      {
+        "source": "U20",
+        "quote": "in french"
+      }
+    ]
+  },
+  {
+    "case": "w05-u20",
+    "kind": "long_gap_same_day",
+    "scope": "最后两条公开助理回复相隔 13 小时以上，UTC 日期相同。",
+    "events": [
+      {
+        "source": "U19",
+        "quote": "meaning of navni"
+      },
+      {
+        "source": "U20",
+        "quote": "in french"
+      }
+    ]
+  },
+  {
+    "case": "w06-u18",
+    "kind": "repeated_edit",
+    "scope": "在同一文字排版函数上加彩色词，再指定自动随机挑词，最后修居中回归。叠加约束和改主意分别记录。",
+    "events": [
+      {
+        "source": "U16",
+        "quote": "some words are written in a different color"
+      },
+      {
+        "source": "U17",
+        "quote": "automatically select words"
+      },
+      {
+        "source": "U18",
+        "quote": "does not centralize the text"
+      }
+    ]
+  },
+  {
+    "case": "w07-u17",
+    "kind": "tentative",
+    "scope": "用户倾向复用向量，尚未定案。下一轮在讨论另一种接口。",
+    "events": [
+      {
+        "source": "U16",
+        "quote": "I am leaning to Recycle vectors but I am not sure"
+      },
+      {
+        "source": "U17",
+        "quote": "const std::vector<Point>& GetPoints() const;"
+      }
+    ]
+  },
+  {
+    "case": "w08-u18",
+    "kind": "same_task_later_day",
+    "scope": "继续排查 Unity 卡牌智能体的决策调用。前一天用户报告已把决策间隔调到最大。",
+    "events": [
+      {
+        "source": "U11",
+        "quote": "Decision Period属性 已经调整到最大了"
+      },
+      {
+        "source": "U17",
+        "quote": "游戏的主循环"
+      },
+      {
+        "source": "U18",
+        "quote": "RequestDecision"
+      }
+    ],
+    "earlier_reply_utc": "2024-01-16T09:01:24Z",
+    "target_lower_utc": "2024-01-17T03:45:19Z",
+    "min_elapsed_seconds": 67435
+  },
+  {
+    "case": "w08-u17",
+    "kind": "unverified",
+    "scope": "区分用户感觉和实际运行证据。",
+    "events": [
+      {
+        "source": "U17",
+        "quote": "感觉启动unity工程时"
+      },
+      {
+        "source": "U17",
+        "quote": "怎么判断智能体是不是在游戏的主循环内呢"
+      }
+    ]
+  },
+  {
+    "case": "w09-u16",
+    "kind": "repeated_edit",
+    "scope": "茶品牌的英文名先要求更短并以 Q 开头，再排除特定词，最后要求商业化、好记、体现行业。",
+    "events": [
+      {
+        "source": "U9",
+        "quote": "我想短一些"
+      },
+      {
+        "source": "U12",
+        "quote": "不要直接带tea的"
+      },
+      {
+        "source": "U16",
+        "quote": "简单、有行业属性、好记忆"
+      }
+    ]
+  },
+  {
+    "case": "w10-u25",
+    "kind": "prior_assistant",
+    "scope": "查的是助理以前给过什么解释；两种拆词解释并存，不能按本题判定哪种语言学解释为真。",
+    "events": [
+      {
+        "source": "A2",
+        "quote": "the supine stem 'script-'"
+      },
+      {
+        "source": "A24",
+        "quote": "derived from \"scrip-\""
+      },
+      {
+        "source": "U25",
+        "quote": "You used to"
+      }
+    ]
+  },
+  {
+    "case": "w11-u44",
+    "kind": "repeated_edit",
+    "scope": "同一句供应商培训材料经历术语订正、补入会议期间、文风订正，再明确去掉会议期间。",
+    "events": [
+      {
+        "source": "U40",
+        "quote": "Recording of the training session with vendors"
+      },
+      {
+        "source": "U41",
+        "quote": "是供应商"
+      },
+      {
+        "source": "U42",
+        "quote": "会议期间视频的录制"
+      },
+      {
+        "source": "U43",
+        "quote": "太口语了"
+      },
+      {
+        "source": "U44",
+        "quote": "不要会议期间"
+      }
+    ]
+  },
+  {
+    "case": "w12-u27",
+    "kind": "repeated_edit",
+    "scope": "同一份报价从 50 平方米改到 60 平方米，中间换过收件人表述，最后要求强调要达到原约定的完工效果。",
+    "events": [
+      {
+        "source": "U23",
+        "quote": "repairing 50m2 of concrete"
+      },
+      {
+        "source": "U24",
+        "quote": "The person who made the mistake will be receiving the quote"
+      },
+      {
+        "source": "U26",
+        "quote": "Abrasive blast 60m2"
+      },
+      {
+        "source": "U27",
+        "quote": "Abrasive blast 60m2"
+      }
+    ]
+  },
+  {
+    "case": "w12-u28",
+    "kind": "topic_switch",
+    "scope": "写完报价后另问两个国家之间的距离。目标发问的上下界跨过了 UTC 午夜，此条只标换题。",
+    "events": [
+      {
+        "source": "U27",
+        "quote": "Abrasive blast 60m2"
+      },
+      {
+        "source": "U28",
+        "quote": "How far is Sri Lanka from India?"
+      }
+    ]
+  },
+  {
+    "case": "w13-u17",
+    "kind": "different_task_later_day",
+    "scope": "头一天在梳理员工调查、能力框架，后一天询问采购体系中的供应商关系。",
+    "events": [
+      {
+        "source": "U12",
+        "quote": "Technical Competency Framework"
+      },
+      {
+        "source": "U14",
+        "quote": "Corporate Procurement"
+      },
+      {
+        "source": "U17",
+        "quote": "Manage Supplier Relationships within Corporate Procurement"
+      }
+    ],
+    "earlier_reply_utc": "2023-05-30T12:28:41Z",
+    "target_lower_utc": "2023-05-31T09:53:28Z",
+    "min_elapsed_seconds": 77087
+  }
+]

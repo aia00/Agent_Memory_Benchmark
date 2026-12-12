@@ -1,0 +1,92 @@
+{
+  "dataset": "allenai/WildChat-1M",
+  "config": "default",
+  "split": "train",
+  "revision": "f12f35c1a0a6084770f68fa40a6167d36b1984e1",
+  "provider": "Hugging Face datasets-server /filter",
+  "requested_page_size": 45,
+  "filters": {
+    "zh": {
+      "language": "Chinese",
+      "minimum_turns": 16,
+      "redacted": false
+    },
+    "en": {
+      "language": "English",
+      "minimum_turns": 18,
+      "redacted": false
+    }
+  },
+  "offsets": {
+    "zh": [
+      0,
+      55,
+      110,
+      165,
+      220,
+      290,
+      330,
+      370,
+      425,
+      480,
+      540,
+      600
+    ],
+    "en": [
+      0,
+      70,
+      120,
+      190,
+      245,
+      300,
+      370,
+      440,
+      500,
+      550,
+      600,
+      665,
+      720,
+      775,
+      840,
+      905,
+      960,
+      1015,
+      1080,
+      1140,
+      1195,
+      1250,
+      1310,
+      1370,
+      1430,
+      1485,
+      1540,
+      1595,
+      1650,
+      1710,
+      1770,
+      1825,
+      1880,
+      1935,
+      1990,
+      2040
+    ]
+  },
+  "viewed_records": 2159,
+  "after_integrity_checks": 2027,
+  "after_content_and_prefix_checks": 1083,
+  "selected_rows": [
+    719499,
+    707565,
+    379055,
+    243397,
+    370438,
+    672989,
+    696742,
+    657828,
+    664242,
+    556169,
+    172826,
+    754351,
+    153547
+  ]
+}
