@@ -1,6 +1,6 @@
 # Agent Memory Benchmark
 
-这套评测用公开长对话检查 **Memy 有没有把当前缺少的必要信息送进 agent 的上下文**。同一条请求可以在不同的可见窗口里重放，检查哪些信息已经在场、哪些由本次交付补齐。
+**当前版本适合检查同一段长对话里有没有漏掉必要信息、引用错误或混入旧版本。** Memy 在处理新提示时会按当前会话 ID 排除该会话的记忆。每段原始对话按一个会话入库时，26 个需要历史的判分点全部引用本会话，跨会话补齐率没有可用的分母。这套数据可作回归用例；选择 Memy 的默认召回算法需要另有跨会话证据。
 
 当前版本 **memy-public-long-v2** 收录 13 段 WildChat 公开会话中的 40 个真实追问，每题前有 1–43 轮完整问答，涵盖办公写作、编程、数据分析、学习和日常任务。每题附两份独立标注和可回查的原文出处。[数据集与评分说明](datasets/memy-public-long-v2/README.md) · [逐题浏览文件](datasets/memy-public-long-v2/examples.html) · [评测能力与局限](audit/README.md)
 
@@ -25,6 +25,8 @@ python3 -B bench.py score --tier quick --receipts /tmp/memy-receipts.jsonl
 把 `export` 生成的逐题输入交给被测算法，每题只包含提问时已发生的历史。下载后在浏览器打开 `examples.html`，可以查看每题的前文、判分点和参考答案。
 
 当前评分器可自动核对逐字引文、来源、截至轮次和交付量。必要信息补齐率按缺项轮计算，并接受忠实的等价表达；公开会话的真实宿主窗口未知，整套语义补齐率还需复核。仓库根目录下运行 `python3 -B audit/evaluate.py` 可复现受控窗口与交付对照。[审计结果](audit/results.json)
+
+在仓库根目录运行 `python3 -B audit/session_scope.py` 可逐题检查会话排除的影响。假定宿主已提供当前会话最近 3 轮，两种划分下都有 19 个判分点的已标出处在窗口内。按 UTC 日期人为切分后，有 2 个窗口外判分点可从较早日期补到已标引文。实际新增补齐由送达回执核对，当前发布包没有 Memy 实跑回执。[会话划分、分母与回执用法](audit/README.md#prompt-scope) · [逐题结果](audit/session_scope.json)
 
 ## 数据来源
 

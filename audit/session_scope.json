@@ -1,0 +1,205 @@
+[
+  {
+    "mode": "thread",
+    "current_session_window_rounds": 3,
+    "queries": 40,
+    "history_slots": 26,
+    "host_window_exact": 19,
+    "could_add_from_prior_session": 0,
+    "blocked_by_session_exclusion": 7,
+    "ambiguous_history_slots": 0,
+    "ambiguous_query_ids": [],
+    "supplied_receipts": 0,
+    "unscored_receipts_ambiguous_day": [],
+    "eligible_with_receipt": 0,
+    "eligible_missing_receipt": 0,
+    "new_exact_matches_from_receipts": null,
+    "eligible_receipts_needing_reading": 0,
+    "receipts_with_summary_to_review": [],
+    "history_by_case": {
+      "w01-u04": {
+        "status": "already_in_window"
+      },
+      "w01-u24": {
+        "status": "already_in_window"
+      },
+      "w02-u16": {
+        "status": "already_in_window"
+      },
+      "w02-u26": {
+        "status": "already_in_window"
+      },
+      "w03-u04": {
+        "status": "already_in_window"
+      },
+      "w03-u14": {
+        "status": "blocked_by_session_exclusion"
+      },
+      "w03-u21": {
+        "status": "already_in_window"
+      },
+      "w03-u22": {
+        "status": "blocked_by_session_exclusion"
+      },
+      "w04-u09": {
+        "status": "already_in_window"
+      },
+      "w04-u28": {
+        "status": "already_in_window"
+      },
+      "w05-u17": {
+        "status": "blocked_by_session_exclusion"
+      },
+      "w06-u16": {
+        "status": "already_in_window"
+      },
+      "w06-u18": {
+        "status": "already_in_window"
+      },
+      "w07-u17": {
+        "status": "already_in_window"
+      },
+      "w08-u10": {
+        "status": "already_in_window"
+      },
+      "w08-u18": {
+        "status": "blocked_by_session_exclusion"
+      },
+      "w09-u16": {
+        "status": "blocked_by_session_exclusion"
+      },
+      "w10-u20": {
+        "status": "blocked_by_session_exclusion"
+      },
+      "w10-u25": {
+        "status": "blocked_by_session_exclusion"
+      },
+      "w11-u43": {
+        "status": "already_in_window"
+      },
+      "w11-u44": {
+        "status": "already_in_window"
+      },
+      "w12-u04": {
+        "status": "already_in_window"
+      },
+      "w12-u19": {
+        "status": "already_in_window"
+      },
+      "w12-u25": {
+        "status": "already_in_window"
+      },
+      "w12-u30": {
+        "status": "already_in_window"
+      },
+      "w13-u11": {
+        "status": "already_in_window"
+      }
+    }
+  },
+  {
+    "mode": "utc-day",
+    "current_session_window_rounds": 3,
+    "queries": 40,
+    "history_slots": 26,
+    "host_window_exact": 19,
+    "could_add_from_prior_session": 2,
+    "blocked_by_session_exclusion": 4,
+    "ambiguous_history_slots": 1,
+    "ambiguous_query_ids": [
+      "w03-u14",
+      "w12-u28"
+    ],
+    "supplied_receipts": 0,
+    "unscored_receipts_ambiguous_day": [],
+    "eligible_with_receipt": 0,
+    "eligible_missing_receipt": 2,
+    "new_exact_matches_from_receipts": null,
+    "eligible_receipts_needing_reading": 0,
+    "receipts_with_summary_to_review": [],
+    "history_by_case": {
+      "w01-u04": {
+        "status": "already_in_window"
+      },
+      "w01-u24": {
+        "status": "already_in_window"
+      },
+      "w02-u16": {
+        "status": "already_in_window"
+      },
+      "w02-u26": {
+        "status": "already_in_window"
+      },
+      "w03-u04": {
+        "status": "already_in_window"
+      },
+      "w03-u14": {
+        "status": "ambiguous_query_day"
+      },
+      "w03-u21": {
+        "status": "already_in_window"
+      },
+      "w03-u22": {
+        "status": "can_complete_from_prior_session",
+        "has_same_session_alternative": true,
+        "receipt": "missing"
+      },
+      "w04-u09": {
+        "status": "already_in_window"
+      },
+      "w04-u28": {
+        "status": "already_in_window"
+      },
+      "w05-u17": {
+        "status": "blocked_by_session_exclusion"
+      },
+      "w06-u16": {
+        "status": "already_in_window"
+      },
+      "w06-u18": {
+        "status": "already_in_window"
+      },
+      "w07-u17": {
+        "status": "already_in_window"
+      },
+      "w08-u10": {
+        "status": "already_in_window"
+      },
+      "w08-u18": {
+        "status": "can_complete_from_prior_session",
+        "has_same_session_alternative": false,
+        "receipt": "missing"
+      },
+      "w09-u16": {
+        "status": "blocked_by_session_exclusion"
+      },
+      "w10-u20": {
+        "status": "blocked_by_session_exclusion"
+      },
+      "w10-u25": {
+        "status": "blocked_by_session_exclusion"
+      },
+      "w11-u43": {
+        "status": "already_in_window"
+      },
+      "w11-u44": {
+        "status": "already_in_window"
+      },
+      "w12-u04": {
+        "status": "already_in_window"
+      },
+      "w12-u19": {
+        "status": "already_in_window"
+      },
+      "w12-u25": {
+        "status": "already_in_window"
+      },
+      "w12-u30": {
+        "status": "already_in_window"
+      },
+      "w13-u11": {
+        "status": "already_in_window"
+      }
+    }
+  }
+]
