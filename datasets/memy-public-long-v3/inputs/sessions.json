@@ -1,0 +1,223 @@
+{
+  "w01": {
+    "policy": "gap:6",
+    "sessions": [
+      {
+        "session": "w01:s1",
+        "first_round": 1,
+        "session_date": "2024-02-29",
+        "last_round": 20
+      },
+      {
+        "session": "w01:s2",
+        "first_round": 21,
+        "session_date": "2024-02-29",
+        "last_round": 32
+      },
+      {
+        "session": "w01:s3",
+        "first_round": 33,
+        "session_date": "2024-03-02",
+        "last_round": 34
+      }
+    ]
+  },
+  "w02": {
+    "policy": "gap:6",
+    "sessions": [
+      {
+        "session": "w02:s1",
+        "first_round": 1,
+        "session_date": "2024-02-28",
+        "last_round": 14
+      },
+      {
+        "session": "w02:s2",
+        "first_round": 15,
+        "session_date": "2024-02-29",
+        "last_round": 26
+      }
+    ]
+  },
+  "w03": {
+    "policy": "gap:6",
+    "sessions": [
+      {
+        "session": "w03:s1",
+        "first_round": 1,
+        "session_date": "2023-08-23",
+        "last_round": 13
+      },
+      {
+        "session": "w03:s2",
+        "first_round": 14,
+        "session_date": "2023-08-24",
+        "last_round": 22
+      }
+    ]
+  },
+  "w04": {
+    "policy": "gap:6",
+    "sessions": [
+      {
+        "session": "w04:s1",
+        "first_round": 1,
+        "session_date": "2023-06-23",
+        "last_round": 26
+      },
+      {
+        "session": "w04:s2",
+        "first_round": 27,
+        "session_date": "2023-06-24",
+        "last_round": 34
+      }
+    ]
+  },
+  "w05": {
+    "policy": "gap:6",
+    "sessions": [
+      {
+        "session": "w05:s1",
+        "first_round": 1,
+        "session_date": "2023-08-19",
+        "last_round": 20
+      }
+    ]
+  },
+  "w06": {
+    "policy": "gap:6",
+    "sessions": [
+      {
+        "session": "w06:s1",
+        "first_round": 1,
+        "session_date": "2024-02-05",
+        "last_round": 18
+      }
+    ]
+  },
+  "w07": {
+    "policy": "gap:6",
+    "sessions": [
+      {
+        "session": "w07:s1",
+        "first_round": 1,
+        "session_date": "2024-02-22",
+        "last_round": 20
+      }
+    ]
+  },
+  "w08": {
+    "policy": "gap:6",
+    "sessions": [
+      {
+        "session": "w08:s1",
+        "first_round": 1,
+        "session_date": "2024-01-16",
+        "last_round": 15
+      },
+      {
+        "session": "w08:s2",
+        "first_round": 16,
+        "session_date": "2024-01-17",
+        "last_round": 18
+      }
+    ]
+  },
+  "w09": {
+    "policy": "gap:6",
+    "sessions": [
+      {
+        "session": "w09:s1",
+        "first_round": 1,
+        "session_date": "2024-01-25",
+        "last_round": 16
+      }
+    ]
+  },
+  "w10": {
+    "policy": "gap:6",
+    "sessions": [
+      {
+        "session": "w10:s1",
+        "first_round": 1,
+        "session_date": "2023-11-23",
+        "last_round": 19
+      },
+      {
+        "session": "w10:s2",
+        "first_round": 20,
+        "session_date": "2023-11-23",
+        "last_round": 25
+      }
+    ]
+  },
+  "w11": {
+    "policy": "gap:6",
+    "sessions": [
+      {
+        "session": "w11:s1",
+        "first_round": 1,
+        "session_date": "2023-06-06",
+        "last_round": 44
+      }
+    ]
+  },
+  "w12": {
+    "policy": "gap:6",
+    "sessions": [
+      {
+        "session": "w12:s1",
+        "first_round": 1,
+        "session_date": "2024-03-18",
+        "last_round": 1
+      },
+      {
+        "session": "w12:s2",
+        "first_round": 2,
+        "session_date": "2024-03-19",
+        "last_round": 15
+      },
+      {
+        "session": "w12:s3",
+        "first_round": 16,
+        "session_date": "2024-03-20",
+        "last_round": 20
+      },
+      {
+        "session": "w12:s4",
+        "first_round": 21,
+        "session_date": "2024-03-20",
+        "last_round": 27
+      },
+      {
+        "session": "w12:s5",
+        "first_round": 28,
+        "session_date": "2024-03-21",
+        "last_round": 28
+      },
+      {
+        "session": "w12:s6",
+        "first_round": 29,
+        "session_date": "2024-03-21",
+        "last_round": 30
+      }
+    ]
+  },
+  "w13": {
+    "policy": "gap:6",
+    "sessions": [
+      {
+        "session": "w13:s1",
+        "first_round": 1,
+        "session_date": "2023-05-30",
+        "last_round": 12
+      },
+      {
+        "session": "w13:s2",
+        "first_round": 13,
+        "session_date": "2023-05-31",
+        "last_round": 17
+      }
+    ]
+  }
+}
